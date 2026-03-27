@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # my_github_project
 
 A new Flutter project.
@@ -14,3 +15,6 @@ A few resources to get you started if this is your first Flutter project:
 For help getting started with Flutter development, view the
 [online documentation](https://docs.flutter.dev/), which offers tutorials,
 samples, guidance on mobile development, and a full API reference.
+=======
+# food-app
+>>>>>>> 175195e47e4f2c22ae572810dfb8e9ab076f2a38
